@@ -12,9 +12,9 @@ gate and that the winner strictly outscores every other candidate.
 
 Run: `node main.ts` — test: `node test.ts`.
 
-## The entry (107 chars, 21 words)
+## The entry (106 chars, 22 words)
 
-> ★☆☆☆☆ He locks the office door at 9 p.m., then complains I scream at 3 a.m. I was filing a noise complaint.
+> ★☆☆☆☆ He locks the office door at 9 p.m., then asks why I scream at 3 a.m. I was filing a noise complaint.
 
 ## Why it wins
 
@@ -23,7 +23,9 @@ Run: `node main.ts` — test: `node test.ts`.
    line is in the cat's own voice.
 2. **A real comic idea, not a list of complaints** — the 3 a.m. screaming is
    not random yowling; it is revealed, in the last three words, as a formal
-   filing. The payoff redefines the setup instead of reporting it.
+   filing. The setup never says the word "complaint" — the owner only asks
+   why — so the payoff redefines the setup as a surprise instead of echoing
+   it.
 3. **Feline voice** — being locked out, screaming at a closed door at
    3 a.m., and treating the whole thing as the owner's failure are cat
    preoccupations, not a person complaining.
@@ -31,8 +33,9 @@ Run: `node main.ts` — test: `node test.ts`.
    timestamps (9 p.m. lockout, 3 a.m. filing) frame a single night, so the
    grievance feels lived in rather than generic.
 5. **Every word earns its place** — sharp opening (★☆☆☆☆, locked door),
-   no padding, and the closing line lands the joke with no inference needed:
-   the scream was the complaint.
+   no padding, and the closing line lands the joke: "complaint" first
+   appears in the last three words, so the scream's redefinition as a
+   formal filing is a surprise, not an echo.
 
 ## License
 

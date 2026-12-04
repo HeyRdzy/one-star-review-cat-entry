@@ -15,10 +15,12 @@ export type Scored = { text: string; total: number; parts: number[] };
 
 export const candidates: string[] = [
   // Door locked at 9 p.m., 3 a.m. screaming reframed as paperwork: the
-  // scream IS the complaint, formally filed. The two timestamps frame one
-  // night — lockout, then filing — and the payoff redefines the setup in
-  // the last three words. Escalates the premise instead of denying it.
-  "★☆☆☆☆ He locks the office door at 9 p.m., then complains I scream at 3 a.m. I was filing a noise complaint.",
+  // scream IS the complaint, formally filed. The setup never says the word
+  // "complaint" — the owner only "asks why" — so "filing a noise complaint"
+  // lands in the last three words as a brand-new concept, not an echo.
+  // The two timestamps frame one night — lockout, then filing — and the
+  // payoff redefines the setup in the last three words.
+  "★☆☆☆☆ He locks the office door at 9 p.m., then asks why I scream at 3 a.m. I was filing a noise complaint.",
   // Keyboard nap becomes authorship: blamed for the email, then claims it
   // — and claims it was better. Concrete (keyboard), but the payoff is a
   // boast the setup only half earns.
